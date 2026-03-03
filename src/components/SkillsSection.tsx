@@ -2,8 +2,12 @@ import { motion } from "framer-motion";
 
 const skillCategories = [
   {
-    title: "Languages",
-    skills: ["Python", "JavaScript", "HTML/CSS", "SQL", "C#"],
+    title: "AI / ML",
+    skills: ["TensorFlow", "Keras", "OpenCV", "NLP", "Deep Learning"],
+  },
+  {
+    title: "Data Science",
+    skills: ["Python", "pandas", "NumPy", "Matplotlib", "Seaborn"],
   },
   {
     title: "Frontend",
@@ -19,11 +23,7 @@ const skillCategories = [
   },
   {
     title: "Cloud & DevOps",
-    skills: ["AWS S3", "Git", "REST APIs"],
-  },
-  {
-    title: "AI / ML",
-    skills: ["TensorFlow", "OpenCV", "pandas", "NumPy"],
+    skills: ["AWS S3", "Git", "REST APIs", "JWT Auth"],
   },
 ];
 

@@ -22,12 +22,12 @@ const HeroSection = () => {
             Sai Dhiyanesh
           </h1>
           <h2 className="text-3xl md:text-5xl font-bold text-muted-foreground mb-6">
-            I build things for the web.
+            AI/ML Engineer & Full-Stack Developer.
           </h2>
           <p className="text-secondary-foreground max-w-xl text-lg leading-relaxed mb-8">
-            Full-stack developer & CS undergrad at SRM University, passionate about building 
-            production-ready applications with modern tech stacks — from MERN & Django to 
-            AI-powered solutions.
+            AI/ML engineer & full-stack developer at SRM University, building intelligent systems 
+            with deep learning, computer vision, and NLP — and shipping them as production-ready 
+            web applications with modern stacks.
           </p>
           <div className="flex items-center gap-4">
             <a href="https://github.com/dhiyanesh11" target="_blank" rel="noopener noreferrer"

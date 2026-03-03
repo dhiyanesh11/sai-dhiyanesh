@@ -24,16 +24,16 @@ const AboutSection = () => {
             className="space-y-4 text-secondary-foreground leading-relaxed"
           >
             <p>
-              I'm a Computer Science undergraduate at <span className="text-foreground font-medium">SRM University, Chennai</span> (CGPA: 7.9/10), 
-              with hands-on experience building production-grade applications across the full stack.
+              I'm an <span className="text-foreground font-medium">AI/ML engineer</span> and CS undergraduate at <span className="text-foreground font-medium">SRM University, Chennai</span> (CGPA: 7.9/10), 
+              with deep experience in deep learning, computer vision, and building intelligent systems.
             </p>
             <p>
-              I've interned twice at <span className="text-foreground font-medium">Larsen & Toubro</span>, working with Angular, Flutter, 
-              .NET Core, and SQL Server — shipping real features used in enterprise environments.
+              I also bring strong full-stack chops — having interned twice at <span className="text-foreground font-medium">Larsen & Toubro</span>, 
+              working with Angular, Flutter, .NET Core, and SQL Server to ship enterprise-grade features.
             </p>
             <p>
-              Beyond web development, I'm passionate about <span className="text-foreground font-medium">AI/ML integration</span> into 
-              real-world applications and love turning complex data into actionable insights.
+              I love bridging the gap between <span className="text-foreground font-medium">AI/ML and production software</span> — building 
+              models and deploying them as real, usable applications.
             </p>
           </motion.div>
 

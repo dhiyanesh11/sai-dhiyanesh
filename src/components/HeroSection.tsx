@@ -12,7 +12,7 @@ const HeroSection = () => {
       }} />
       
       <div className="relative z-10 w-full max-w-6xl mx-auto grid md:grid-cols-[1fr_auto] gap-12 items-center">
-        <motion.div
+        <motion.div className="order-2 md:order-1 text-center md:text-left"
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
@@ -49,15 +49,15 @@ const HeroSection = () => {
           </div>
         </motion.div>
 
-        <motion.div
+        <motion.div className="order-1 md:order-2 flex justify-center mb-8 md:mb-0"
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-          className="hidden md:block"
+          
         >
           <div className="relative group">
             <div className="absolute -inset-1 rounded-2xl bg-primary/20 blur-xl group-hover:bg-primary/30 transition-colors duration-500" />
-            <div className="relative w-72 h-72 rounded-2xl overflow-hidden border-2 border-primary/30">
+            <div className="relative w-48 h-48 md:w-72 md:h-72 rounded-2xl overflow-hidden border-2 border-primary/30">
               <img src={profileImg} alt="Sai Dhiyanesh" className="w-full h-full object-cover object-top" />
               <div className="absolute inset-0 bg-primary/10 mix-blend-multiply" />
             </div>

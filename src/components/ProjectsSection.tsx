@@ -6,14 +6,14 @@ const projects = [
     title: "AI-Powered Lost & Found",
     description:
       "A full-stack Lost & Found platform with AI-ready matching workflows. Users can report lost items, admins manage found items. Features secure JWT auth, role-based access, and AWS S3 image storage.",
-    tech: ["React", "Node.js", "MongoDB", "AWS S3", "JWT"],
+    tech: ["React", "Node.js", "MongoDB", "AWS S3", "JWT","REST APIs"],
     github: "https://github.com/dhiyanesh11",
   },
   {
-    title: "Lost & Found AI",
+    title: "Machine Learning Item Matching System",
     description:
       "An AI-enhanced extension that uses machine learning to match lost item descriptions with found items. Includes text similarity matching, image recognition assistance, and a recommendation system.",
-    tech: ["Python", "Machine Learning", "Computer Vision", "NLP"],
+    tech: ["Python", "Machine Learning", "NLP", "Recommendation Systems"],
     github: "https://github.com/dhiyanesh11",
   },
   {

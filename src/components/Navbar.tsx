@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
+import logo from "@/assets/logo.png";
 
 const navLinks = [
   { label: "About", href: "#about" },
@@ -30,8 +31,8 @@ const Navbar = () => {
       }`}
     >
       <nav className="flex items-center justify-between px-6 md:px-12 py-4 max-w-7xl mx-auto">
-        <a href="#" className="font-mono text-primary font-bold text-lg">
-          {"<SD />"}
+        <a href="#" className="flex items-center">
+          <img src={logo} alt="SD Logo" className="h-8 w-8 rounded" />
         </a>
 
         {/* Desktop */}

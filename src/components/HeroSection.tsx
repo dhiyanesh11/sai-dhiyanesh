@@ -65,13 +65,14 @@ const HeroSection = () => {
         </motion.div>
       </div>
 
-      <motion.div
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 text-muted-foreground"
+      <motion.a
+        href="#about"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 text-muted-foreground hover:text-primary transition-colors cursor-pointer"
         animate={{ y: [0, 8, 0] }}
         transition={{ repeat: Infinity, duration: 2 }}
       >
         <ChevronDown size={24} />
-      </motion.div>
+      </motion.a>
     </section>
   );
 };

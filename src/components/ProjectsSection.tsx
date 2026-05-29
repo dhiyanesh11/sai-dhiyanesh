@@ -1,13 +1,22 @@
 import { motion } from "framer-motion";
 import { ExternalLink, Github, Folder } from "lucide-react";
 
-const projects = [
+type Project = {
+  title: string;
+  description: string;
+  tech: string[];
+  github: string;
+  link?: string;
+};
+
+const projects: Project[] = [
   {
     title: "AI-Powered Lost & Found",
     description:
       "A full-stack Lost & Found platform with AI-ready matching workflows. Users can report lost items, admins manage found items. Features secure JWT auth, role-based access, and AWS S3 image storage.",
     tech: ["React", "Node.js", "MongoDB", "AWS S3", "JWT","REST APIs"],
     github: "https://github.com/dhiyanesh11",
+    link: "https://lost-and-found-nu-rust.vercel.app/",
   },
   {
     title: "Machine Learning Item Matching System",
@@ -75,10 +84,18 @@ const ProjectsSection = () => {
                   </span>
                 ))}
               </div>
-              <a href={project.github} target="_blank" rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-foreground hover:text-primary transition-colors">
-                <Github size={18} />
-              </a>
+              <div className="flex items-center gap-4">
+                <a href={project.github} target="_blank" rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-foreground hover:text-primary transition-colors">
+                  <Github size={18} />
+                </a>
+                {project.link && (
+                  <a href={project.link} target="_blank" rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 text-foreground hover:text-primary transition-colors">
+                    <ExternalLink size={18} />
+                  </a>
+                )}
+              </div>
             </motion.div>
           ))}
         </div>

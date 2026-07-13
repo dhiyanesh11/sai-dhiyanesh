@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { GraduationCap, Award, Code2, ExternalLink } from "lucide-react";
+import { GraduationCap, Award, Code2, ExternalLink, Github } from "lucide-react";
 
 const AboutSection = () => {
   return (
@@ -69,11 +69,11 @@ const AboutSection = () => {
               </div>
               <div className="grid grid-cols-3 gap-3 text-center">
                 <div>
-                  <p className="text-xl font-bold text-foreground">122</p>
+                  <p className="text-xl font-bold text-foreground">143</p>
                   <p className="text-xs text-muted-foreground">Solved</p>
                 </div>
                 <div>
-                  <p className="text-xl font-bold text-foreground">379</p>
+                  <p className="text-xl font-bold text-foreground">465</p>
                   <p className="text-xs text-muted-foreground">Submissions</p>
                 </div>
                 <div>
@@ -82,9 +82,39 @@ const AboutSection = () => {
                 </div>
               </div>
               <div className="flex gap-2 mt-3 justify-center">
-                <span className="text-xs px-2 py-0.5 rounded-full bg-green-500/10 text-green-400">Easy 53</span>
-                <span className="text-xs px-2 py-0.5 rounded-full bg-yellow-500/10 text-yellow-400">Med 54</span>
-                <span className="text-xs px-2 py-0.5 rounded-full bg-red-500/10 text-red-400">Hard 15</span>
+                <span className="text-xs px-2 py-0.5 rounded-full bg-green-500/10 text-green-400">Easy 64</span>
+                <span className="text-xs px-2 py-0.5 rounded-full bg-yellow-500/10 text-yellow-400">Med 63</span>
+                <span className="text-xs px-2 py-0.5 rounded-full bg-red-500/10 text-red-400">Hard 16</span>
+              </div>
+            </a>
+
+            {/* GitHub Stats */}
+            <a
+              href="https://github.com/dhiyanesh11"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="glass-card p-5 block hover:border-primary/30 transition-colors duration-300 group"
+            >
+              <div className="flex items-center justify-between mb-3">
+                <div className="flex items-center gap-3">
+                  <Github size={18} className="text-primary" />
+                  <h3 className="font-semibold text-sm">GitHub</h3>
+                </div>
+                <ExternalLink size={14} className="text-muted-foreground group-hover:text-primary transition-colors" />
+              </div>
+              <div className="grid grid-cols-3 gap-3 text-center">
+                <div>
+                  <p className="text-xl font-bold text-foreground">12</p>
+                  <p className="text-xs text-muted-foreground">Repositories</p>
+                </div>
+                <div>
+                  <p className="text-xl font-bold text-foreground">2</p>
+                  <p className="text-xs text-muted-foreground">Followers</p>
+                </div>
+                <div>
+                  <p className="text-xl font-bold text-foreground">0</p>
+                  <p className="text-xs text-muted-foreground">Following</p>
+                </div>
               </div>
             </a>
 

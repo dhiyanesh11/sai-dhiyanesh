@@ -11,40 +11,47 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "Autonomous AI Software Engineer",
+    description:
+      "An autonomous AI agent designed to write, test, debug, and ship code. Leverages LLMs, agentic workflows, prompt chaining, code analysis tools, and terminal sandboxing to execute complex software engineering tasks independently.",
+    tech: ["Python", "LLMs", "LangChain", "Agentic AI", "Git"],
+    github: "https://github.com/dhiyanesh11/autonomous-ai-software-engineer",
+  },
+  {
     title: "AI-Powered Lost & Found",
     description:
       "A full-stack Lost & Found platform with AI-ready matching workflows. Users can report lost items, admins manage found items. Features secure JWT auth, role-based access, and AWS S3 image storage.",
-    tech: ["React", "Node.js", "MongoDB", "AWS S3", "JWT","REST APIs"],
-    github: "https://github.com/dhiyanesh11",
+    tech: ["React", "Node.js", "MongoDB", "AWS S3", "JWT", "REST APIs"],
+    github: "https://github.com/dhiyanesh11/lost-and-found",
     link: "https://lost-and-found-nu-rust.vercel.app/",
   },
   {
-    title: "Machine Learning Item Matching System",
+    title: "Lost & Found AI Matching Service",
     description:
-      "An AI-enhanced extension that uses machine learning to match lost item descriptions with found items. Includes text similarity matching, image recognition assistance, and a recommendation system.",
-    tech: ["Python", "Machine Learning", "NLP", "Recommendation Systems"],
-    github: "https://github.com/dhiyanesh11",
+      "An AI-enhanced microservice that uses machine learning and natural language processing to match lost item descriptions with found items. Features text similarity models and a recommendation engine.",
+    tech: ["Python", "Machine Learning", "NLP", "FastAPI", "scikit-learn"],
+    github: "https://github.com/dhiyanesh11/Lost-Found-AI-Matching-Service",
   },
   {
     title: "UniMart — University Marketplace",
     description:
       "Full-stack marketplace for university students with React & Django. Includes secure REST APIs, user authentication, PostgreSQL optimization, and AWS S3 integration.",
     tech: ["React", "Django", "PostgreSQL", "AWS S3"],
-    github: "https://github.com/dhiyanesh11",
+    github: "https://github.com/dhiyanesh11/Uni-Mart",
   },
   {
     title: "Age & Gender Detection",
     description:
       "Computer vision model to detect age group and gender using deep learning. Includes dataset preprocessing, CNN training, and real-time camera demo.",
     tech: ["Python", "OpenCV", "TensorFlow", "Keras"],
-    github: "https://github.com/dhiyanesh11",
+    github: "https://github.com/dhiyanesh11/age-and-gender",
   },
   {
     title: "Football Analysis",
     description:
       "Data analysis project extracting insights from football data — team performance, scoring patterns, and feature importance through EDA and visualization.",
     tech: ["Python", "pandas", "NumPy", "Matplotlib"],
-    github: "https://github.com/dhiyanesh11",
+    github: "https://github.com/dhiyanesh11/football-analysis-model",
   },
 ];
 

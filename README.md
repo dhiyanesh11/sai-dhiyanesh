@@ -2,7 +2,9 @@
 
 Personal portfolio for AI/ML engineering and full-stack software projects.
 
-Live project: [Ark100k](https://ark100k.space).
+## Ark100k
+
+[Ark100k](https://ark100k.space) is an interactive colony-ship game website set aboard a 100,000-pod ship bound for Kepler-452b. Players can explore the ship in 3D, book a pod, and choose a crew role. The site is deployed on AWS and Cloudflare and has 6,000+ players.
 
 ## Featured AI work
 

@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ExternalLink, Github, Folder } from "lucide-react";
+import { ExternalLink, Github } from "lucide-react";
 
 type Project = {
   title: string;
@@ -7,15 +7,37 @@ type Project = {
   tech: string[];
   github: string;
   link?: string;
+  featured?: boolean;
 };
 
 const projects: Project[] = [
   {
     title: "Autonomous AI Software Engineer",
-    description:
-      "An autonomous AI agent designed to write, test, debug, and ship code. Leverages LLMs, agentic workflows, prompt chaining, code analysis tools, and terminal sandboxing to execute complex software engineering tasks independently.",
+    description: "An AI coding agent built to plan engineering tasks, generate and inspect code, debug failures, and coordinate a software delivery workflow.",
     tech: ["Python", "LLMs", "LangChain", "Agentic AI", "Git"],
     github: "https://github.com/dhiyanesh11/autonomous-ai-software-engineer",
+    featured: true,
+  },
+  {
+    title: "Domain-Specialized LLM with Hybrid RAG",
+    description: "A domain-focused question answering system combining retrieval augmented generation with hybrid search over a specialized knowledge base.",
+    tech: ["Python", "LLMs", "RAG", "Hybrid Search"],
+    github: "https://github.com/dhiyanesh11/Domain-specialized-LLM-with-hybrid-RAG-",
+    featured: true,
+  },
+  {
+    title: "Neural Network Optimization & Benchmarking",
+    description: "A config-driven framework for applying model optimizations and comparing accuracy, latency, model size, and memory under a consistent protocol.",
+    tech: ["Python", "PyTorch", "Model Optimization", "Benchmarking"],
+    github: "https://github.com/dhiyanesh11/Neural-Network-Optimization-Benchmarking-Framework",
+    featured: true,
+  },
+  {
+    title: "Intelligent API Traffic Management",
+    description: "An API gateway and control plane for request routing, rate limiting, traffic visibility, and adaptive protection, with a local observability stack.",
+    tech: ["Python", "FastAPI", "Redis", "PostgreSQL", "Prometheus"],
+    github: "https://github.com/dhiyanesh11/Intelligent-API-Traffic-Management-System",
+    featured: true,
   },
   {
     title: "AI-Powered Lost & Found",
@@ -31,6 +53,12 @@ const projects: Project[] = [
       "An AI-enhanced microservice that uses machine learning and natural language processing to match lost item descriptions with found items. Features text similarity models and a recommendation engine.",
     tech: ["Python", "Machine Learning", "NLP", "FastAPI", "scikit-learn"],
     github: "https://github.com/dhiyanesh11/Lost-Found-AI-Matching-Service",
+  },
+  {
+    title: "AI Resume Matcher",
+    description: "A resume matching project for comparing candidate profiles with job requirements using machine learning and natural language processing.",
+    tech: ["Python", "Machine Learning", "NLP"],
+    github: "https://github.com/dhiyanesh11/resume-matcher-ai",
   },
   {
     title: "UniMart — University Marketplace",
@@ -70,7 +98,7 @@ const ProjectsSection = () => {
           <div className="flex-1 h-px bg-border ml-4" />
         </motion.div>
 
-        <div className="space-y-8">
+        <div className="grid gap-6 md:grid-cols-2">
           {projects.map((project, i) => (
             <motion.div
               key={i}
@@ -80,7 +108,10 @@ const ProjectsSection = () => {
               transition={{ delay: i * 0.1 }}
               className="glass-card p-8 hover:border-primary/30 transition-all duration-300 hover:glow-border"
             >
-              <h3 className="text-2xl font-bold mb-3">{project.title}</h3>
+              <div className="flex items-start justify-between gap-4 mb-3">
+                <h3 className="text-xl font-bold">{project.title}</h3>
+                {project.featured && <span className="shrink-0 font-mono text-[10px] uppercase tracking-wider text-primary">Featured AI</span>}
+              </div>
               <p className="text-secondary-foreground leading-relaxed mb-6">
                 {project.description}
               </p>
@@ -94,12 +125,12 @@ const ProjectsSection = () => {
               <div className="flex items-center gap-4">
                 <a href={project.github} target="_blank" rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-foreground hover:text-primary transition-colors">
-                  <Github size={18} />
+                  <Github size={18} /> <span className="text-sm">Source</span>
                 </a>
                 {project.link && (
                   <a href={project.link} target="_blank" rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 text-foreground hover:text-primary transition-colors">
-                    <ExternalLink size={18} />
+                    <ExternalLink size={18} /> <span className="text-sm">Live demo</span>
                   </a>
                 )}
               </div>

@@ -5,12 +5,18 @@ type Project = {
   title: string;
   description: string;
   tech: string[];
-  github: string;
+  github?: string;
   link?: string;
   featured?: boolean;
 };
 
 const projects: Project[] = [
+  {
+    title: "Ark100k",
+    description: "Explore the live Ark100k project.",
+    tech: [],
+    link: "https://ark100k.space",
+  },
   {
     title: "Autonomous AI Software Engineer",
     description: "An AI coding agent built to plan engineering tasks, generate and inspect code, debug failures, and coordinate a software delivery workflow.",
@@ -123,10 +129,12 @@ const ProjectsSection = () => {
                 ))}
               </div>
               <div className="flex items-center gap-4">
-                <a href={project.github} target="_blank" rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-foreground hover:text-primary transition-colors">
-                  <Github size={18} /> <span className="text-sm">Source</span>
-                </a>
+                {project.github && (
+                  <a href={project.github} target="_blank" rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 text-foreground hover:text-primary transition-colors">
+                    <Github size={18} /> <span className="text-sm">Source</span>
+                  </a>
+                )}
                 {project.link && (
                   <a href={project.link} target="_blank" rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 text-foreground hover:text-primary transition-colors">

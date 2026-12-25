@@ -7,15 +7,17 @@ type Project = {
   tech: string[];
   github?: string;
   link?: string;
+  linkLabel?: string;
   featured?: boolean;
 };
 
 const projects: Project[] = [
   {
     title: "Ark100k",
-    description: "Explore the live Ark100k project.",
-    tech: [],
+    description: "An interactive colony-ship game website set aboard a 100,000-pod ship bound for Kepler-452b. Players can explore the ship in 3D, book a pod, and choose a crew role. Deployed on AWS and Cloudflare, with 6,000+ players.",
+    tech: ["Interactive Game", "3D Exploration", "AWS", "Cloudflare", "6,000+ Players"],
     link: "https://ark100k.space",
+    linkLabel: "Explore Ark100k",
   },
   {
     title: "Autonomous AI Software Engineer",
@@ -138,7 +140,7 @@ const ProjectsSection = () => {
                 {project.link && (
                   <a href={project.link} target="_blank" rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 text-foreground hover:text-primary transition-colors">
-                    <ExternalLink size={18} /> <span className="text-sm">Live demo</span>
+                    <ExternalLink size={18} /> <span className="text-sm">{project.linkLabel ?? "Live demo"}</span>
                   </a>
                 )}
               </div>

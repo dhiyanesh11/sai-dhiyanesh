@@ -2,6 +2,8 @@
 
 Personal portfolio for AI/ML engineering and full-stack software projects.
 
+Live project: [Ark100k](https://ark100k.space).
+
 ## Featured AI work
 
 - [Autonomous AI Software Engineer](https://github.com/dhiyanesh11/autonomous-ai-software-engineer) — agentic software engineering workflows.

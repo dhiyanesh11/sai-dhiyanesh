@@ -13,7 +13,7 @@ Personal portfolio for AI/ML engineering and full-stack software projects.
 - [Neural Network Optimization & Benchmarking](https://github.com/dhiyanesh11/Neural-Network-Optimization-Benchmarking-Framework) — consistent model optimization benchmarks.
 - [Intelligent API Traffic Management](https://github.com/dhiyanesh11/Intelligent-API-Traffic-Management-System) — routing, rate limiting, and traffic visibility.
 
-The portfolio also features AI matching, marketplace, and computer vision work. Each project links to its source repository and, where available, its live demo.
+The portfolio also features AI matching, marketplace, and computer vision work. Project cards link to their source repositories or live websites.
 
 ## Run locally
 
